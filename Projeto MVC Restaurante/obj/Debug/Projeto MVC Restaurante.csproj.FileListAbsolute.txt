@@ -1,0 +1,7 @@
+C:\Users\User\OneDrive\Documentos\faculdade\quarto semestre\Estrutura de Dados 2\Projeto MVC Restaurante\Projeto MVC Restaurante\bin\Debug\Projeto MVC Restaurante.exe.config
+C:\Users\User\OneDrive\Documentos\faculdade\quarto semestre\Estrutura de Dados 2\Projeto MVC Restaurante\Projeto MVC Restaurante\bin\Debug\Projeto MVC Restaurante.exe
+C:\Users\User\OneDrive\Documentos\faculdade\quarto semestre\Estrutura de Dados 2\Projeto MVC Restaurante\Projeto MVC Restaurante\bin\Debug\Projeto MVC Restaurante.pdb
+C:\Users\User\OneDrive\Documentos\faculdade\quarto semestre\Estrutura de Dados 2\Projeto MVC Restaurante\Projeto MVC Restaurante\obj\Debug\Projeto MVC Restaurante.csprojAssemblyReference.cache
+C:\Users\User\OneDrive\Documentos\faculdade\quarto semestre\Estrutura de Dados 2\Projeto MVC Restaurante\Projeto MVC Restaurante\obj\Debug\Projeto MVC Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documentos\faculdade\quarto semestre\Estrutura de Dados 2\Projeto MVC Restaurante\Projeto MVC Restaurante\obj\Debug\Projeto MVC Restaurante.exe
+C:\Users\User\OneDrive\Documentos\faculdade\quarto semestre\Estrutura de Dados 2\Projeto MVC Restaurante\Projeto MVC Restaurante\obj\Debug\Projeto MVC Restaurante.pdb
